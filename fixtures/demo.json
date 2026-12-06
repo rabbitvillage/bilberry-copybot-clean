@@ -1,0 +1,10 @@
+{
+  "notice": "合成資料，只用於軟體行為展示，不是真實交易或歷史績效",
+  "activities": [
+    {"offset": 1, "type": "TRADE", "side": "BUY", "token": "101", "condition": "1", "outcome": "No", "size": "20", "price": "0.41"},
+    {"offset": 2, "type": "TRADE", "side": "BUY", "token": "102", "condition": "2", "outcome": "Yes", "size": "10", "price": "0.41"},
+    {"offset": 3, "type": "TRADE", "side": "SELL", "token": "101", "condition": "1", "outcome": "No", "size": "10", "price": "0.40"},
+    {"offset": 4, "type": "MERGE", "side": "", "token": "101", "condition": "1", "outcome": "", "size": "5", "price": "0"},
+    {"offset": 5, "type": "REDEEM", "side": "", "token": "102", "condition": "2", "outcome": "Yes", "size": "10", "price": "0"}
+  ]
+}

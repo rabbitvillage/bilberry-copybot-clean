@@ -1,0 +1,21 @@
+# Build output
+/target
+
+# Secrets (keep the example)
+credentials.toml
+.env
+.env.*
+!.env.example
+
+# Runtime state, ledgers, logs
+/runtime/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*-backup*
+
+# OS
+.DS_Store
+._*

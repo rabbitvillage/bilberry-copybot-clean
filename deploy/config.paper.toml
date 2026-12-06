@@ -1,0 +1,25 @@
+# 所有金額為乾跑研究用預設，不是推薦的真金投入。
+source_wallet = "<SOURCE_WALLET>"
+sizing = "ratio"
+# ratio『份數比例』：按來源成交份數乘此比例，實際支出另受價格、費用與各項額度約束。
+copy_ratio = "0.01"
+# 來源每筆買入成交金額必須嚴格大於此值；不累加，賣出不受此門檻限制。
+source_buy_cash_threshold = "200"
+fixed_buy_cash = "2"
+paper_cash = "1000"
+max_order_cash = "10"
+max_event_cost = "25"
+max_total_cost = "200"
+max_daily_buy_cash = "500"
+max_daily_loss = "25"
+max_price_slippage = "0.01"
+max_relative_slippage = "0.03"
+max_signal_age_secs = 90
+max_book_age_secs = 15
+max_feed_age_secs = 120
+poll_seconds = 3
+overlap_seconds = 300
+max_pages = 100
+state_dir = "/var/lib/bilberry-copybot-paper"
+credentials_file = "/etc/bilberry-copybot-paper/credentials.toml"
+stop_file = "/var/lib/bilberry-copybot-paper/STOP"
